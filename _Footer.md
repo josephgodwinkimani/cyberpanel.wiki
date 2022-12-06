@@ -1,4 +1,4 @@
 # Cyber Panel
 ### The hosting control panel for OpenLiteSpeed
 
-[Cyber Panel]( https://cyberpanel.net/)
+[Cyber Panel website]( https://cyberpanel.net/) | [Cyber Panel Forum]( https://community.cyberpanel.net/)
