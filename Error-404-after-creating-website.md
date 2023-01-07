@@ -4,7 +4,7 @@
 
 2. Ensure your website domain record is available under that list.
 
-3. Restart OpenLiteSpeed using the ssh command `service restart lsws`
+3. Restart OpenLiteSpeed using the ssh command `sudo service lsws reload`
 
 ### Reason No. 2 - Wrong Document Root
 
@@ -14,7 +14,7 @@
 
 2. Add `/public` suffix at end of `Document Root` for Laravel based websites or whichever folder your want to serve your website files from.
 
-3. Restart OpenLiteSpeed using the ssh command `service restart lsws`
+3. Restart OpenLiteSpeed using the ssh command `sudo service lsws reload`
 
 ### Reason No. 3 - Permissions Issue
 
@@ -22,7 +22,7 @@
 
 2. On File Manager click on **Fix Permissions**
 
-3. If you are running a WordPress website change permalink settings and restart OpenLiteSpeed using the ssh command `service restart lsws`
+3. If you are running a WordPress website change permalink settings and restart OpenLiteSpeed using the ssh command `sudo service lsws reload`
 
 ### Reason No. 4 - Rewrite Rules Issue
 
