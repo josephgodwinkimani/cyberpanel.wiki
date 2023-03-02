@@ -17,6 +17,8 @@ $ rm -f /etc/letsencrypt/live/mydomain.com/privkey.pem && rm -f /etc/letsencrypt
 Then run this command from [How to fix SSL issues in CyberPanel](https://community.cyberpanel.net/t/how-to-fix-ssl-issues-in-cyberpanel/90#debugging-with-command-line-6)
 
 ```bash
+$ /root/.acme.sh/acme.sh --upgrade --auto-upgrade
+
 $ /root/.acme.sh/acme.sh --issue -d mydomain.com -d www.mydomain.com --cert-file /etc/letsencrypt/live/mydomain.com/cert.pem --key-file /etc/letsencrypt/live/mydomain.com/privkey.pem --fullchain-file /etc/letsencrypt/live/mydomain.com/fullchain.pem -w /usr/local/lsws/Example/html --force --debug
 
 ## Add paths to the Private Keys and `fullchain.pem`
