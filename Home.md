@@ -1,7 +1,29 @@
-[<img src="https://community.cyberpanel.net/uploads/default/original/1X/416fdec0e96357d11f7b2756166c61b1aeca5939.png" width="50%" alt="rclone logo">](https://rclone.org/)
+[<img src="https://community.cyberpanel.net/uploads/default/original/1X/416fdec0e96357d11f7b2756166c61b1aeca5939.png" width="50%" alt="cyberpanel logo">](https://cyberpanel.net/)
 
-Welcome to the josephgodwinkimani/cyberpanel wiki!
+Welcome to the `josephgodwinkimani/cyberpanel` wiki!
 
-josephgodwinkimani/cyberpanel is a fork of [original project by Usman Nasir and collaborators.](https://github.com/usmannasir/cyberpanel)
+`josephgodwinkimani/cyberpanel` is a fork of [original project by Usman Nasir and collaborators.](https://github.com/usmannasir/cyberpanel)
 
-See the links to the right for the pages of useful content!
+* [Getting started after Installation](https://community.cyberpanel.net/t/cant-access-website-show-cyberpanel-installed-page/38018/2)
+* [How to Set Up DNS configurations for CyberPanel](https://community.cyberpanel.net/t/tutorial-how-to-setup-dns-configurations-for-cyberpanel/38094)
+* [How to install any PHP modules using PEAR Package Manager](https://community.cyberpanel.net/t/tutorial-how-to-install-any-php-modules-using-pear-package-manager/37785)
+* [How to remove port 8090](https://community.cyberpanel.net/t/how-to-remove-port-8090-from-cyberpanel/30648)
+* [Setting up Fully qualified domain name for SnappyMail](https://community.cyberpanel.net/t/tutorial-setting-up-fully-qualified-domain-name-for-snappymail/37898)
+* [How to install SSL certificate from external sources](https://community.cyberpanel.net/t/the-same-domain-for-website-and-e-mail/38322/2)
+* [How to change website domain or subdomain](https://community.cyberpanel.net/t/tutorial-how-to-change-website-domain-or-subdomain/37917)
+* [How to Reset the Litespeed Admin Credentials](https://www.interserver.net/tips/kb/how-to-reset-the-litespeed-admin-credentials/)
+* [Setting up NodeJS for your apps](https://community.cyberpanel.net/t/deploy-nodejs-app-doesnnt-work/36389/2)
+* [Change MariaDB log configuration for your own purposes](https://community.cyberpanel.net/t/how-to-check-database-logs/37979/2)
+* [How to allow your SnappyMail users to change their mailbox passwords](https://community.cyberpanel.net/t/tutorial-how-to-allow-your-snappymail-users-to-change-their-mailbox-passwords/38084)
+* [Script to Install Ioncube in PHP 7.2 - 8.1](https://community.cyberpanel.net/t/how-to-install-ioncube-loader-extension-on-php-8-1/38145/9)
+* [How to clean PHP Sessions](https://community.cyberpanel.net/t/high-cpu-usage-4cpu-8gb-ram/37904/2)
+* [Use RCLONE to backup all mariaDB databases](https://github.com/josephgodwinkimani/cyberpanel-mods/blob/main/rclone_mariadb)
+* [Cannot Delete a Website/ Remove remnants from a deleted Website](https://community.cyberpanel.net/t/404-error-in-one-only-website-after-deleting-some-child-domain-sites/38352/3)
+* [Imunify ERROR: Can’t connect to agent. Check php part of application](https://community.cyberpanel.net/t/cant-connect-to-agent-check-php-part-of-application/38601)
+* [How to fix 503 Service Unavailable error](https://raw.githubusercontent.com/josephgodwinkimani/cyberpanel-mods/main/fix_503_service_unavailable.sh)
+* [How to deploy DNSSEC with PowerDNS](https://blog.garraux.net/2014/02/deploying-dnssec-with-powerdns/)
+* [How to Migrate from Cloudways to Vultr with CyberPanel Hosting](https://community.cyberpanel.net/t/trying-to-migrate-a-site-from-cloudways-vultr-to-vultr-cyberpanel/39421)
+* [How to Install WordPress Website on CyberPanel with DigitalOcean Cloud Hosting, Domain Name, Cloudflare CDN, Free SSL & Email for $5 Month](https://community.cyberpanel.net/t/full-setup-guide-on-installing-wordpress-website-on-cyberpanel-with-digitalocean-cloud-hosting-domain-name-cloudflare-cdn-free-ssl-email-for-5-month/31224)
+* [How to Add a Second IP address for your Websites](https://community.cyberpanel.net/t/tutorial-how-to-add-2nd-ip-for-websites/14117)
+* [How to Add GeoLite2 to MailWatch](https://community.cyberpanel.net/t/mailwatch-mailscanner-geolite2-activation/35227/4)
+* [How to Set up a Cronjob for a PHP file](https://community.cyberpanel.net/t/setup-a-cronjob-for-a-php-file/38435/8)
