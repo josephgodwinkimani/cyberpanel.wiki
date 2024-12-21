@@ -27,3 +27,4 @@ Welcome to the `josephgodwinkimani/cyberpanel` wiki!
 * [How to Add a Second IP address for your Websites](https://community.cyberpanel.net/t/tutorial-how-to-add-2nd-ip-for-websites/14117)
 * [How to Add GeoLite2 to MailWatch](https://community.cyberpanel.net/t/mailwatch-mailscanner-geolite2-activation/35227/4)
 * [How to Set up a Cronjob for a PHP file](https://community.cyberpanel.net/t/setup-a-cronjob-for-a-php-file/38435/8)
+* [How to setup your own Mailserver with Mailcow](https://community.cyberpanel.net/t/tutorial-how-to-setup-your-own-mailserver-with-mailcow/54720)
