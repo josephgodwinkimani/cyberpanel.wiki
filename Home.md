@@ -2,6 +2,9 @@
 
 Welcome to the `josephgodwinkimani/cyberpanel` wiki!
 
+![Version-Management-CyberPanel](https://github.com/user-attachments/assets/3d8ab1f2-e127-416f-8b8f-b9f87bc353b8)
+
+
 `josephgodwinkimani/cyberpanel` is a fork of [original project by Usman Nasir and collaborators.](https://github.com/usmannasir/cyberpanel)
 
 * [Getting started after Installation](https://community.cyberpanel.net/t/cant-access-website-show-cyberpanel-installed-page/38018/2)
