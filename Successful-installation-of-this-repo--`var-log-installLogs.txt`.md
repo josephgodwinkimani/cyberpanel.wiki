@@ -1,3 +1,5 @@
+On **AlmaLinux release 9.5 (Teal Serval)**:
+
 ```
 
 Starting installation..,1
